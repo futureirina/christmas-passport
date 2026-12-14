@@ -1,0 +1,665 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Christmas Passport · Speaking Club 03</title>
+<meta name="description" content="Seven countries. Seven traditions. One Christmas adventure. A self-check game for Speaking Club 03.">
+<meta name="theme-color" content="#102A49">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23102A49'/%3E%3Cpath d='M32 9l5 16h17l-14 10 5 17-13-10-13 10 5-17-14-10h17z' fill='%23F4D38E'/%3E%3C/svg%3E">
+<link rel="preload" href="assets/img/japan.jpg" as="image">
+<style>
+:root{--navy:#102A49;--midnight:#1E3B5D;--gold:#F4D38E;--gold-2:#d9b66a;--ivory:#F8F5ED;--deep:#0a1b31;--good:#2f7a58;--bad:#8a4350;--muted:#c8d3e0;
+--serif:Georgia,"Times New Roman",Times,serif;--sans:"Avenir Next","Segoe UI",system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;background:#0a1b31}
+body{margin:0;min-height:100vh;color:var(--ivory);font:17px/1.5 var(--sans);background:radial-gradient(120% 70vh at 50% -10vh,#2a527b 0%,var(--midnight) 40%,var(--navy) 75%,var(--deep) 100%) no-repeat,var(--deep);overflow-x:hidden}
+.sr-only{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+a{color:var(--gold)}
+button,input{font:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.wrap{position:relative;z-index:1;max-width:760px;margin:0 auto;padding:16px 16px 40px}
+/* header */
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.club{color:var(--gold);font-size:12px;letter-spacing:.22em;font-weight:600;text-transform:uppercase}
+.audio{display:flex;align-items:center;gap:10px;background:#0c2240cc;border:1px solid #f4d38e55;border-radius:999px;padding:5px 12px 5px 6px}
+.audio button{display:flex;align-items:center;gap:6px;border:0;background:transparent;color:var(--ivory);font-size:14px;padding:6px 8px;border-radius:999px}
+.audio button:hover{background:#ffffff14}
+.audio svg{width:18px;height:18px;fill:none;stroke:var(--gold);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.audio input[type=range]{width:110px;accent-color:var(--gold);cursor:pointer}
+/* fairy lights */
+.lights{height:26px;margin:14px 0 0;background:radial-gradient(circle at 50% 0,transparent 0) ;position:relative}
+.lights::before{content:"";position:absolute;left:0;right:0;top:4px;height:14px;border-top:1px solid #f4d38e55;border-radius:50%}
+.lights span{position:absolute;top:10px;width:7px;height:7px;border-radius:50%;background:#ffe3a3;box-shadow:0 0 8px 3px #f4d38e88;animation:twinkle 3.2s ease-in-out infinite}
+@keyframes twinkle{50%{opacity:.35;box-shadow:0 0 3px 1px #f4d38e44}}
+/* title */
+.hero{position:relative;text-align:center;padding:8px 0 4px}
+.hero svg.globe{position:absolute;left:50%;top:-6px;width:270px;height:270px;transform:translateX(-50%);opacity:.13;pointer-events:none}
+h1{position:relative;margin:6px 0 2px;font:700 clamp(38px,8.5vw,62px)/1.05 var(--serif);color:var(--gold);letter-spacing:.01em;text-shadow:0 2px 20px #f4d38e33}
+.in-game .tagline,.in-game .hero svg.globe{display:none}
+.in-game h1{font-size:clamp(26px,5vw,34px);margin:0}
+.in-game .lights{margin-top:6px}
+.tagline{position:relative;margin:6px 0 0;color:var(--ivory);font:italic clamp(16px,3.6vw,20px)/1.45 var(--serif)}
+/* panel */
+.panel{position:relative;margin-top:18px;background:linear-gradient(180deg,#14335acc,#0f2846ee);border:1px solid #f4d38e66;border-radius:22px;padding:22px;box-shadow:0 18px 50px #0007, inset 0 1px 0 #ffffff12}
+.screen{animation:enter .45s ease both}
+@keyframes enter{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+h2{font:700 clamp(24px,5vw,32px)/1.2 var(--serif);color:var(--gold);margin:6px 0 10px;text-align:center}
+h3{font:700 20px/1.3 var(--serif);color:var(--gold);margin:22px 0 10px}
+p{margin:.4em 0}
+.center{text-align:center}
+.small{font-size:14px;color:var(--muted)}
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:14px;padding:14px 18px;border:1px solid var(--gold);background:#1c3b61;color:var(--ivory);font-weight:600;min-height:48px}
+.btn:hover{background:#244a77}
+.btn.primary{width:100%;margin-top:16px;background:linear-gradient(180deg,#f8dfa6,#e9c57a);color:var(--navy);border-color:#f8dfa6;font-size:18px;box-shadow:0 6px 18px #f4d38e33}
+.btn.primary:hover{filter:brightness(1.05)}
+.btn[disabled]{opacity:.6;cursor:default}
+/* boarding pass */
+.pass{display:grid;grid-template-columns:1fr 210px;background:var(--ivory);color:var(--navy);border-radius:18px;overflow:hidden;box-shadow:0 12px 30px #0006;position:relative}
+.pass .main{padding:18px 20px 18px 22px;position:relative}
+.pass .stub{padding:18px 16px;background:#efe7d3;border-left:2px dashed #b7a273;position:relative}
+.pass .stub::before,.pass .stub::after{content:"";position:absolute;left:-13px;width:24px;height:24px;border-radius:50%;background:#0f2846}
+.pass .stub::before{top:-12px}.pass .stub::after{bottom:-12px}
+.pass-head{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #10294922;padding-bottom:10px;margin-bottom:12px}
+.pass-head b{font:700 13px var(--sans);letter-spacing:.22em}
+.pass-head span{font-size:12px;letter-spacing:.12em;color:#6b5a32;font-weight:600}
+.route{display:flex;align-items:center;gap:10px;margin:4px 0 12px}
+.route .code{font:700 28px/1 var(--sans);letter-spacing:.04em;color:var(--navy)}
+.route .lbl{display:block;font:600 10px var(--sans);letter-spacing:.16em;color:#7a6a45;text-transform:uppercase}
+.route .plane{flex:1;display:flex;align-items:center;gap:6px;color:#b08d3e;font-size:20px}
+.route .plane::before,.route .plane::after{content:"";flex:1;border-top:2px dotted #b08d3e}
+.fields{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:12px}
+.fields .lbl{display:block;font:600 10px var(--sans);letter-spacing:.16em;color:#7a6a45;text-transform:uppercase}
+.fields b{font:700 15px var(--sans)}
+.name-label{display:block;font:600 11px var(--sans);letter-spacing:.16em;color:#7a6a45;text-transform:uppercase}
+.name-field{display:block;width:100%;margin-top:4px;padding:12px 14px;border:2px solid #c9b483;border-radius:12px;background:#fffdf7;color:var(--navy);font:600 19px var(--serif)}
+.name-field:focus{border-color:var(--navy);outline:none;box-shadow:0 0 0 3px #f4d38e}
+.name-error{min-height:1.3em;margin:6px 0 0;color:#8a2c3b;font-size:14px;font-weight:600}
+.stub .lbl{display:block;font:600 10px var(--sans);letter-spacing:.16em;color:#7a6a45;text-transform:uppercase;margin-bottom:6px}
+.stub-flags{display:flex;flex-wrap:wrap;gap:8px 7px;margin:6px 0 14px}
+.stub-flags img{height:28px;width:auto;border-radius:2px;box-shadow:0 0 0 1px #10294933}
+.barcode{height:40px;background:repeating-linear-gradient(90deg,var(--navy) 0 2px,transparent 2px 4px,var(--navy) 4px 5px,transparent 5px 8px,var(--navy) 8px 11px,transparent 11px 13px);opacity:.85;border-radius:2px}
+.stub small{display:block;margin-top:6px;font:600 10px var(--sans);letter-spacing:.2em;color:#7a6a45;text-align:center}
+.flags-row{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;margin:18px 0 4px}
+.flags-row img{height:30px;width:auto;border-radius:3px;box-shadow:0 0 0 1px #f4d38e66,0 4px 10px #0005}
+.howto{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:16px}
+.howto div{background:#0c2240aa;border:1px solid #f4d38e33;border-radius:14px;padding:10px 12px;font-size:14px;text-align:center}
+.howto b{display:block;color:var(--gold);font:700 22px var(--serif)}
+/* journey */
+.meta{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:14px;color:var(--gold);flex-wrap:wrap}
+.meta .who{color:var(--muted);max-width:60%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.track{height:6px;background:#ffffff1f;border-radius:6px;margin:10px 0 12px;overflow:hidden}
+.fill{height:100%;background:linear-gradient(90deg,#d9b66a,#f8dfa6);border-radius:6px;transition:width .5s ease}
+.tray{display:flex;justify-content:space-between;gap:6px;margin:0 0 14px}
+.slot{position:relative;flex:1;max-width:58px;aspect-ratio:1;border-radius:50%;border:2px dashed #f4d38e55;display:grid;place-items:center;background:#0b1f3a}
+.slot img{width:auto;height:34%;max-width:72%;border-radius:2px;filter:grayscale(1);opacity:.35}
+.slot.now{border-style:solid;border-color:var(--gold);box-shadow:0 0 0 3px #f4d38e2e}
+.slot.now img{filter:none;opacity:.9}
+.slot.done{border-style:double;border-width:4px;border-color:var(--gold)}
+.slot.done img{filter:none;opacity:1}
+.slot.missed img{filter:grayscale(.2);opacity:.75}
+.slot.done::after{content:"✓";position:absolute;right:-4px;bottom:-4px;width:20px;height:20px;border-radius:50%;background:var(--gold);color:var(--navy);font:700 13px/20px var(--sans);text-align:center}
+.photo{position:relative;border-radius:16px;overflow:hidden;aspect-ratio:2/1;background:#0b1f3a;box-shadow:0 10px 28px #0006}
+.photo img.pic{width:100%;height:100%;object-fit:cover;display:block}
+.photo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 45%,#08182ccc 100%);pointer-events:none}
+.place{position:absolute;left:16px;bottom:12px;z-index:2;display:flex;align-items:center;gap:12px}
+.place img{height:34px;width:auto;border-radius:3px;box-shadow:0 0 0 1px #ffffff88,0 3px 10px #0008}
+.place .country{font:700 clamp(22px,5vw,30px)/1.1 var(--serif);color:#fff;text-shadow:0 2px 8px #000a}
+.place .stop{display:block;font:600 11px var(--sans);letter-spacing:.2em;color:var(--gold);text-transform:uppercase}
+.credit{position:absolute;right:10px;top:8px;z-index:2;font-size:11px;color:#fffc;background:#0008;padding:2px 8px;border-radius:8px;max-width:70%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.question{font:700 clamp(19px,4.2vw,23px)/1.35 var(--serif);text-align:center;margin:18px 0 10px;color:var(--ivory)}
+.question:focus{outline:none}
+.options{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.option{display:flex;align-items:center;gap:12px;width:100%;text-align:left;border:1px solid #f4d38e77;border-radius:14px;background:#1a3a60;color:var(--ivory);padding:12px 14px;min-height:56px;transition:background .2s,border-color .2s,transform .15s}
+.option:hover:not([disabled]){background:#24507f;transform:translateY(-1px)}
+.option .key{flex:none;width:30px;height:30px;border-radius:50%;border:1px solid var(--gold);display:grid;place-items:center;font:700 14px var(--sans);color:var(--gold)}
+.option .tag{margin-left:auto;font-size:13px;font-weight:700}
+.option[disabled]{cursor:default;opacity:.7}
+.option.correct{background:var(--good);border-color:#9fe0bf;opacity:1}
+.option.correct .key{background:#9fe0bf;color:#123;border-color:#9fe0bf}
+.option.chosen-wrong{background:var(--bad);border-color:#e7a2ad;opacity:1}
+.option.chosen-wrong .key{background:#e7a2ad;color:#311;border-color:#e7a2ad}
+.feedback{margin-top:16px;border-radius:16px;padding:14px 16px;background:#0b2039;border:1px solid #f4d38e44;text-align:center}
+.feedback .verdict{font:700 20px var(--serif);color:var(--gold)}
+.feedback .verdict.soft{color:var(--ivory)}
+/* stamp */
+.stamp{position:absolute;right:16px;bottom:14px;z-index:3;width:118px;height:118px;border-radius:50%;border:4px double var(--gold);background:radial-gradient(circle,#102a49ee 60%,#102a49aa);display:grid;place-items:center;text-align:center;transform:rotate(-12deg);box-shadow:0 0 0 2px #102a49aa,0 8px 22px #000a;animation:stampIn .55s cubic-bezier(.2,1.4,.4,1) both}
+.stamp::before{content:"";position:absolute;inset:7px;border-radius:50%;border:1px dashed #f4d38eaa}
+.stamp img{height:30px;width:auto;max-width:56px;border-radius:2px;box-shadow:0 0 0 1px var(--gold)}
+.stamp b{display:block;font:800 11px var(--sans);letter-spacing:.18em;color:var(--gold);margin-top:3px}
+.stamp small{display:block;font:600 9px var(--sans);letter-spacing:.16em;color:var(--ivory)}
+@keyframes stampIn{0%{opacity:0;transform:scale(2.4) rotate(-30deg)}60%{opacity:1;transform:scale(.92) rotate(-10deg)}100%{transform:scale(1) rotate(-12deg)}}
+/* results */
+.res-sub{text-align:center;font:italic 19px/1.4 var(--serif);margin:0 0 4px}
+.score{font:700 clamp(44px,11vw,64px)/1 var(--serif);color:var(--gold);text-align:center;margin:6px 0}
+.passport{display:grid;grid-template-columns:repeat(7,1fr);gap:8px;margin:16px 0 6px}
+.visa{text-align:center;font-size:12px;color:var(--muted)}
+.visa .ring{position:relative;margin:0 auto 6px;width:100%;max-width:74px;aspect-ratio:1;border-radius:50%;display:grid;place-items:center;border:2px dashed #f4d38e66;background:#0b1f3a}
+.visa .ring img{width:auto;height:34%;max-width:70%;border-radius:2px;opacity:.6}
+.visa.got .ring{border:4px double var(--gold);transform:rotate(-8deg)}
+.visa.got .ring img{opacity:1}
+.visa.got{color:var(--ivory)}
+.visa .mark{display:block;font-weight:700;color:var(--gold)}
+.cert-box{margin:18px 0 10px;border:1px solid #f4d38e66;border-radius:14px;overflow:hidden;background:#08182c;box-shadow:0 12px 30px #0007}
+.cert-box img{display:block;width:100%;height:auto}
+.cert-box .loading{padding:60px 10px;text-align:center;color:var(--muted)}
+.actions{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.actions .btn{width:100%}
+.review{list-style:none;padding:0;margin:0}
+.review li{padding:12px 0;border-bottom:1px solid #ffffff1f;display:grid;grid-template-columns:30px 1fr;gap:8px}
+.review .ic{font-weight:800;font-size:18px}
+.review .ok{color:#9fe0bf}.review .no{color:#f0b3bd}
+.review .q{color:var(--muted);font-size:15px}
+footer{position:relative;z-index:1;max-width:760px;margin:0 auto;padding:0 16px 30px;text-align:center;color:var(--muted);font-size:13px}
+footer details{margin-top:8px;text-align:left;background:#0b1f3acc;border:1px solid #f4d38e33;border-radius:14px;padding:10px 14px}
+footer summary{cursor:pointer;color:var(--gold);font-weight:600;text-align:center}
+footer ul{padding-left:18px;margin:10px 0 0}
+footer li{margin:4px 0}
+/* snow + confetti */
+.snow{position:fixed;top:-24px;z-index:0;pointer-events:none;color:#ffffff;opacity:.55;animation:fall linear infinite;will-change:transform}
+@keyframes fall{to{transform:translate3d(var(--drift,20px),110vh,0)}}
+#confetti{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:50}
+#print-area{display:none}
+/* responsive */
+@media (max-width:620px){
+ .wrap{padding:12px 12px 30px}.panel{padding:16px;border-radius:18px}
+ .pass{grid-template-columns:1fr}
+ .pass .stub{border-left:0;border-top:2px dashed #b7a273}
+ .pass .stub::before,.pass .stub::after{top:-13px;left:auto}
+ .pass .stub::before{left:-12px}.pass .stub::after{right:-12px;bottom:auto}
+ .stub-flags{grid-template-columns:repeat(7,1fr)}
+ .options{grid-template-columns:1fr}
+ .howto{grid-template-columns:1fr}
+ .actions{grid-template-columns:1fr}
+ .passport{grid-template-columns:repeat(4,1fr)}
+ .stamp{width:92px;height:92px;right:10px;bottom:10px}.stamp img{height:23px;max-width:44px}.stamp b{font-size:9px}.stamp small{font-size:8px}
+ .audio input[type=range]{width:84px}
+ .fields{grid-template-columns:repeat(3,1fr)}
+}
+@media (prefers-reduced-motion:reduce){
+ *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important}
+ .snow{display:none}
+}
+/* print: only the certificate, A4 landscape */
+@media print{
+ @page{size:A4 landscape;margin:10mm}
+ html,body{background:#fff!important;height:auto}
+ body>*:not(#print-area){display:none!important}
+ #print-area{display:flex!important;align-items:center;justify-content:center;width:100%;height:185mm}
+ #print-area img{max-width:100%;max-height:185mm;width:auto;height:auto;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <span class="club">✦ Speaking Club 03</span>
+    <div class="audio" role="group" aria-label="Sound controls">
+      <button type="button" id="mute" aria-pressed="false" aria-label="Mute sound">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path id="spk" d="M4 9h4l5-4v14l-5-4H4z"/><path id="w1" d="M16 9a4 4 0 0 1 0 6"/><path id="w2" d="M18.5 6.5a7.5 7.5 0 0 1 0 11"/><path id="x1" d="M16 9l6 6M22 9l-6 6" style="display:none"/></svg>
+        <span id="mute-text">Sound on</span>
+      </button>
+      <label class="sr-only" for="vol">Volume</label>
+      <input type="range" id="vol" min="0" max="100" step="5" value="60" aria-valuetext="60 per cent">
+    </div>
+  </div>
+  <div class="lights" aria-hidden="true" id="lights"></div>
+  <header class="hero">
+    <svg class="globe" viewBox="0 0 200 200" aria-hidden="true"><g fill="none" stroke="#F4D38E" stroke-width="1.2"><circle cx="100" cy="100" r="96"/><ellipse cx="100" cy="100" rx="46" ry="96"/><ellipse cx="100" cy="100" rx="78" ry="96"/><line x1="100" y1="4" x2="100" y2="196"/><ellipse cx="100" cy="100" rx="96" ry="34"/><ellipse cx="100" cy="100" rx="96" ry="66"/><line x1="4" y1="100" x2="196" y2="100"/></g></svg>
+    <h1>Christmas Passport</h1>
+    <p class="tagline">Seven Countries. Seven Traditions.<br>One Christmas Adventure.</p>
+  </header>
+  <main class="panel" id="game" aria-live="off"></main>
+</div>
+<footer>
+  <p>Christmas Around the World · Self-check challenge · No sign-in, nothing is saved or sent.</p>
+  <details>
+    <summary>Photo, music and sound credits</summary>
+    <ul id="credits"></ul>
+  </details>
+</footer>
+<div id="print-area" aria-hidden="true"><img id="print-img" alt=""></div>
+<script src="assets/flags.js"></script>
+<script>
+'use strict';
+/* ------------------------------------------------------------------ content */
+const DEST=[
+ {code:'JP',country:'Japan',img:'japan',alt:'A street in Tokyo decorated with Christmas lights',
+  credit:'Video still: Taka Soyama / Pexels',
+  q:'What is a popular Christmas meal in Japan?',options:['Pizza','Fried chicken','Pancakes','Roast beef'],answer:1,
+  explain:'Fried chicken is a popular Christmas meal in Japan. It all started with a KFC advertising campaign in 1974.'},
+ {code:'SE',country:'Sweden',img:'sweden',alt:'A giant Christmas goat in the snow at night in Gävle',
+  credit:'Photo: Seppo Laine, CC BY 2.0 (cropped)',
+  q:'What is the giant Gävle Goat made of?',options:['Ice','Wood','Straw','Paper'],answer:2,
+  explain:'The giant Christmas goat in Gävle is made of straw. It is about ten metres tall!'},
+ {code:'IS',country:'Iceland',img:'iceland',alt:'A snowy street in Reykjavík in December',
+  credit:'Photo: Bryan Ledgard, CC BY 2.0 (cropped)',
+  q:'What might a naughty child find in their shoe?',options:['A potato','A carrot','A chocolate coin','A lemon'],answer:0,
+  explain:'Children leave a shoe on the windowsill. The Yule Lads may leave a potato instead of a present!'},
+ {code:'PH',country:'The Philippines',img:'philippines',alt:'Close-up of thousands of colourful Christmas light bulbs',
+  credit:'Photo: Ramon FVelasquez, CC BY-SA 3.0 (cropped)',
+  q:'Which festival lights up the Christmas season?',options:['The Snow Festival','The Christmas Boat Festival','The Ice Sculpture Festival','The Giant Lantern Festival'],answer:3,
+  explain:'The Giant Lantern Festival in San Fernando is famous for its colourful lights.'},
+ {code:'AU',country:'Australia',img:'australia',alt:'A sunny beach in Queensland, Australia',
+  credit:'Video still: Lucas Botini / Pexels',
+  q:'What might people build on the beach at Christmas?',options:['A snowman','A sandman','An ice castle','A straw goat'],answer:1,
+  explain:'Christmas takes place during the Australian summer, so some people build a sandman instead of a snowman!'},
+ {code:'GB',country:'The United Kingdom',img:'uk',alt:'Two Christmas crackers wrapped in shiny paper',
+  credit:'Photo: Cgros841, public domain',
+  q:'What can you find inside a Christmas cracker?',options:['A potato','A lantern','A paper crown','A Christmas candle'],answer:2,
+  explain:'Christmas crackers often contain a paper crown, a joke and a small gift.'},
+ {code:'UA',country:'Ukraine',img:'ukraine',alt:'People making a traditional Ukrainian Christmas decoration from wheat',
+  credit:'Photo: Anna Korcheva, CC BY-SA 4.0 (cropped)',
+  q:'What does the name of the traditional decoration “pavuk” mean?',options:['Spider','Star','Goat','Bird'],answer:0,
+  explain:'Pavuk means “spider”. It is a traditional Christmas decoration made of straw.'}
+];
+const CREDITS=[
+ ['Japan','“Busy Tokyo Street with Christmas Lights” (video still) by Taka Soyama','https://www.pexels.com/video/busy-tokyo-street-with-christmas-lights-6444411/','Pexels licence','https://www.pexels.com/license/'],
+ ['Sweden','“Gävle goat on December 21, 2009” by Seppo Laine (cropped)','https://commons.wikimedia.org/wiki/File:G%C3%A4vle_goat_on_December_21,_2009.jpg','CC BY 2.0','https://creativecommons.org/licenses/by/2.0/'],
+ ['Iceland','“Iceland December 2014” by Bryan Ledgard (cropped)','https://commons.wikimedia.org/wiki/File:Iceland_December_2014_(15383968363).jpg','CC BY 2.0','https://creativecommons.org/licenses/by/2.0/'],
+ ['The Philippines','“GLFjf1406 06” by Ramon FVelasquez (cropped; this crop is shared under the same licence)','https://commons.wikimedia.org/wiki/File:GLFjf1406_06.JPG','CC BY-SA 3.0','https://creativecommons.org/licenses/by-sa/3.0/'],
+ ['Australia','“Caloundra – Queensland” (video still) by Lucas Botini','https://www.pexels.com/video/caloundra-queensland-19969669/','Pexels licence','https://www.pexels.com/license/'],
+ ['The United Kingdom','“ChristmasCrackers 2” by Cgros841','https://commons.wikimedia.org/wiki/File:ChristmasCrackers_2.jpg','Public domain',''],
+ ['Ukraine','“Traditional Ukrainian Christmas crafting of didukh at Museum of Ukrainian diaspora” by Anna Korcheva (cropped; this crop is shared under the same licence)','https://commons.wikimedia.org/wiki/File:Traditional_Ukrainian_Cristmas_crafting_of_didukh_at_Museum_of_Ukrainian_diaspora.jpg','CC BY-SA 4.0','https://creativecommons.org/licenses/by-sa/4.0/'],
+ ['Flags','National flags from Wikimedia Commons','https://commons.wikimedia.org/wiki/Category:SVG_flags_by_country','Public domain',''],
+ ['Music','“Jingle Bells (Calm)” by Kevin MacLeod (incompetech.com), edited into a seamless loop','https://incompetech.com/','CC BY 3.0','https://creativecommons.org/licenses/by/3.0/'],
+ ['Sound effects','Bells and chimes are synthesised in your browser for this game','','Original','']
+];
+const FLAG_NAME={JP:'Japan',SE:'Sweden',IS:'Iceland',PH:'the Philippines',AU:'Australia',GB:'the United Kingdom',UA:'Ukraine'};
+
+/* ------------------------------------------------------------------ helpers */
+const $=s=>document.querySelector(s);
+const game=$('#game');
+const reduceMotion=window.matchMedia('(prefers-reduced-motion: reduce)');
+const flagImg=(code,cls='')=>`<img class="${cls}" src="${FLAGS[code].src}" alt="Flag of ${FLAG_NAME[code]}" width="60" height="40">`;
+function cleanName(s){
+  return Array.from(String(s).normalize('NFC').replace(/[\u0000-\u001f\u007f-\u009f​-‏‪-‮⁦-⁩]/g,'').replace(/\s+/g,' ').trim()).slice(0,50).join('');
+}
+const state={name:'',i:0,answers:[]};
+const score=()=>state.answers.filter((a,j)=>a===DEST[j].answer).length;
+function show(html,focusSel,scrollTo){
+  document.body.classList.toggle('in-game',!!state.playing);
+  game.innerHTML='<div class="screen">'+html+'</div>';
+  const beh=reduceMotion.matches?'auto':'smooth';
+  const target=scrollTo&&game.querySelector(scrollTo);
+  if(target) target.scrollIntoView({block:'end',behavior:beh});
+  else window.scrollTo({top:0,behavior:beh});
+  if(focusSel){const el=game.querySelector(focusSel); if(el) el.focus({preventScroll:true});}
+}
+
+/* ------------------------------------------------------------------ sound */
+const MUSIC_URL='assets/audio/jingle-bells-calm-loop.m4a';
+const Sound={ctx:null,master:null,music:null,duck:null,fx:null,el:null,src:null,vol:.6,muted:false,started:false,
+  init(){
+    if(this.ctx) return true;
+    const AC=window.AudioContext||window.webkitAudioContext; if(!AC) return false;
+    try{
+      this.ctx=new AC();
+      this.master=this.ctx.createGain(); this.master.connect(this.ctx.destination);
+      this.duck=this.ctx.createGain(); this.duck.connect(this.master);
+      this.music=this.ctx.createGain(); this.music.gain.value=0; this.music.connect(this.duck);
+      this.fx=this.ctx.createGain(); this.fx.connect(this.master);
+      this.apply(); return true;
+    }catch(e){this.ctx=null;return false}
+  },
+  levels(){const v=this.muted?0:this.vol;return{music:1.25*v*v,fx:0.9*Math.pow(v,1.3)}},
+  apply(){
+    const L=this.levels();
+    if(this.ctx){const t=this.ctx.currentTime;
+      const glide=(p,v,tc)=>{ // stop any fade still running (e.g. the music fade-in), then glide to the new level
+        if(p.cancelAndHoldAtTime) p.cancelAndHoldAtTime(t); else {const cur=p.value;p.cancelScheduledValues(t);p.setValueAtTime(cur,t);}
+        p.setTargetAtTime(v,t,tc);};
+      if(this.src) glide(this.music.gain,L.music,.06);
+      glide(this.fx.gain,L.fx,.03);}
+    if(this.el){this.el.volume=Math.min(1,L.music);this.el.muted=this.muted;}
+  },
+  resume(){ if(this.ctx&&this.ctx.state!=='running') this.ctx.resume().catch(()=>{}); },
+  async startMusic(){
+    this.init(); this.resume();
+    if(this.started) return; this.started=true;
+    try{
+      if(!this.ctx||location.protocol==='file:') throw new Error('use element');
+      const r=await fetch(MUSIC_URL); if(!r.ok) throw new Error('http '+r.status);
+      const ab=await r.arrayBuffer();
+      const buf=await new Promise((res,rej)=>{const p=this.ctx.decodeAudioData(ab,res,rej); if(p&&p.catch) p.catch(rej);});
+      // skip encoder padding (pure digital silence) so the loop point is seamless
+      const d=buf.getChannelData(0),lim=Math.min(d.length,Math.floor(buf.sampleRate*.3));
+      let a=0; while(a<lim&&Math.abs(d[a])<1e-5) a++;
+      let b=d.length-1; while(b>d.length-lim&&Math.abs(d[b])<1e-5) b--;
+      const src=this.ctx.createBufferSource(); src.buffer=buf; src.loop=true;
+      src.loopStart=a/buf.sampleRate; src.loopEnd=(b+1)/buf.sampleRate;
+      src.connect(this.music); src.start(0,src.loopStart); this.src=src;
+      const t=this.ctx.currentTime; this.music.gain.cancelScheduledValues(t); this.music.gain.setValueAtTime(0,t);
+      this.music.gain.linearRampToValueAtTime(this.levels().music,t+2.5);
+    }catch(e){
+      try{ this.el=new window.Audio(MUSIC_URL); this.el.loop=true; this.apply(); await this.el.play(); }catch(_){}
+    }
+  },
+  setVolume(v){this.vol=v; this.apply();},
+  setMuted(m){this.muted=m; this.apply(); if(!m) this.resume();},
+  duckMusic(sec){ if(!this.ctx) return; const t=this.ctx.currentTime,g=this.duck.gain; g.cancelScheduledValues(t); g.setValueAtTime(g.value,t); g.linearRampToValueAtTime(.45,t+.06); g.setTargetAtTime(1,t+sec,.35); },
+  bell(f,t,dur=1.6,v=.25){
+    const c=this.ctx,out=c.createGain(); out.gain.value=v; out.connect(this.fx);
+    [[1,1],[2,.45],[2.76,.32],[5.4,.16],[8.93,.07]].forEach(([m,a],k)=>{
+      const o=c.createOscillator(),g=c.createGain(); o.type='sine'; o.frequency.value=f*m;
+      const d=dur/(1+k*.7); g.gain.setValueAtTime(0,t); g.gain.linearRampToValueAtTime(a,t+.006); g.gain.exponentialRampToValueAtTime(.0001,t+d);
+      o.connect(g); g.connect(out); o.start(t); o.stop(t+d+.05);
+    });
+  },
+  soft(f,t,dur=.5,v=.22){ // warm, rounded tone (marimba-like)
+    const c=this.ctx,o=c.createOscillator(),o2=c.createOscillator(),g=c.createGain(),lp=c.createBiquadFilter();
+    o.type='sine';o2.type='triangle';o.frequency.value=f;o2.frequency.value=f*2;lp.type='lowpass';lp.frequency.value=1400;
+    g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(v,t+.012);g.gain.exponentialRampToValueAtTime(.0001,t+dur);
+    const g2=c.createGain(); g2.gain.value=.25; o.connect(g); o2.connect(g2); g2.connect(g); g.connect(lp); lp.connect(this.fx);
+    o.start(t);o2.start(t);o.stop(t+dur+.05);o2.stop(t+dur+.05);
+  },
+  thud(t){
+    const c=this.ctx,o=c.createOscillator(),g=c.createGain(); o.type='sine';
+    o.frequency.setValueAtTime(150,t); o.frequency.exponentialRampToValueAtTime(60,t+.18);
+    g.gain.setValueAtTime(.0001,t); g.gain.linearRampToValueAtTime(.35,t+.008); g.gain.exponentialRampToValueAtTime(.0001,t+.22);
+    o.connect(g); g.connect(this.fx); o.start(t); o.stop(t+.25);
+  },
+  play(kind){
+    if(!this.init()||this.muted) return; this.resume();
+    const t=this.ctx.currentTime+.02;
+    if(kind==='correct'){ this.duckMusic(1.2); this.thud(t+.28); this.bell(1046.5,t,1.6,.22); this.bell(1318.5,t+.11,1.8,.2); this.bell(1568,t+.22,2.2,.18); }
+    else if(kind==='wrong'){ this.duckMusic(.8); this.soft(392,t,.55,.2); this.soft(329.6,t+.16,.8,.18); }
+    else if(kind==='finish'){ this.duckMusic(2.6); [523.25,659.25,783.99,1046.5,1318.5].forEach((f,k)=>this.bell(f,t+k*.12,2.2,.17)); [1046.5,1318.5,1568].forEach(f=>this.bell(f,t+.75,3,.1)); }
+  }
+};
+const muteBtn=$('#mute'),vol=$('#vol');
+function paintMute(){
+  muteBtn.setAttribute('aria-pressed',String(Sound.muted));
+  muteBtn.setAttribute('aria-label',Sound.muted?'Unmute sound':'Mute sound');
+  $('#mute-text').textContent=Sound.muted?'Sound off':'Sound on';
+  $('#w1').style.display=$('#w2').style.display=Sound.muted?'none':'';
+  $('#x1').style.display=Sound.muted?'':'none';
+}
+muteBtn.addEventListener('click',()=>{Sound.setMuted(!Sound.muted); paintMute(); if(!Sound.muted&&state.playing) Sound.startMusic();});
+vol.addEventListener('input',()=>{const v=+vol.value; vol.setAttribute('aria-valuetext',v+' per cent'); Sound.setVolume(v/100); if(v>0&&Sound.muted){Sound.setMuted(false);paintMute();}});
+document.addEventListener('visibilitychange',()=>{
+  if(!Sound.ctx&&!Sound.el) return;
+  if(document.hidden){ if(Sound.ctx) Sound.ctx.suspend().catch(()=>{}); if(Sound.el) Sound.el.pause(); }
+  else { Sound.resume(); if(Sound.el&&state.playing) Sound.el.play().catch(()=>{}); }
+});
+
+/* ------------------------------------------------------------------ screens */
+function welcome(){
+  state.playing=false;
+  show(`
+  <div class="pass" role="group" aria-label="Boarding pass">
+    <div class="main">
+      <div class="pass-head"><b>BOARDING PASS</b><span>CHRISTMAS AIR ✦ XM 2026</span></div>
+      <div class="route" aria-hidden="true">
+        <div><span class="lbl">From</span><span class="code">SC03</span></div>
+        <div class="plane">✈</div>
+        <div><span class="lbl">To</span><span class="code">7 ✦</span></div>
+      </div>
+      <div class="fields" aria-hidden="true">
+        <div><span class="lbl">Flight</span><b>XM 2026</b></div>
+        <div><span class="lbl">Date</span><b>December</b></div>
+        <div><span class="lbl">Stops</span><b>7 countries</b></div>
+      </div>
+      <form id="start-form" novalidate>
+        <label class="name-label" for="player">Passenger: your first name or nickname</label>
+        <input class="name-field" id="player" name="player" maxlength="50" autocomplete="off" autocapitalize="words" spellcheck="false" placeholder="e.g. Alex" aria-describedby="name-error" required>
+        <p class="name-error" id="name-error" role="alert"></p>
+        <button class="btn primary" type="submit">Start your adventure ✈</button>
+      </form>
+    </div>
+    <div class="stub">
+      <span class="lbl">Destinations</span>
+      <div class="stub-flags">${DEST.map(d=>flagImg(d.code)).join('')}</div>
+      <div class="barcode" aria-hidden="true"></div>
+      <small>GATE 25 · SEAT 7A</small>
+    </div>
+  </div>
+  <div class="howto">
+    <div><b>7</b>destinations to visit</div>
+    <div><b>✓</b>one question at each stop</div>
+    <div><b>✦</b>collect stamps and a certificate</div>
+  </div>
+  <p class="small center" style="margin-top:14px">Take your time — there is no timer. Your name is only used on your certificate and is not saved or sent anywhere.</p>`);
+  const field=$('#player'),err=$('#name-error');
+  field.value=state.name;
+  field.addEventListener('input',()=>{err.textContent='';field.removeAttribute('aria-invalid');},{once:false});
+  $('#start-form').addEventListener('submit',e=>{
+    e.preventDefault();
+    const n=cleanName(field.value);
+    if(!n){err.textContent='Please type your first name or nickname.';field.setAttribute('aria-invalid','true');field.focus();return;}
+    state.name=n; state.i=0; state.answers=[]; state.playing=true;
+    Sound.startMusic();
+    question();
+  });
+}
+
+function tray(){
+  return `<div class="tray" aria-hidden="true">${DEST.map((d,j)=>{
+    let c='slot'; if(j<state.answers.length) c+=state.answers[j]===d.answer?' done':' missed'; if(j===state.i) c+=' now';
+    return `<div class="${c}">${flagImg(d.code)}</div>`}).join('')}</div>`;
+}
+
+function question(){
+  const d=DEST[state.i],j=state.i,answered=state.answers.length>j,pick=state.answers[j],right=pick===d.answer;
+  const keys='ABCD';
+  show(`
+  <div class="meta"><span>Destination ${j+1} of 7</span><span class="who">Passenger: <span id="who"></span></span><span>Stamps: ${score()} / 7</span></div>
+  <div class="track" role="progressbar" aria-label="Journey progress" aria-valuemin="0" aria-valuemax="7" aria-valuenow="${j+1}"><div class="fill" style="width:${(j+1)/7*100}%"></div></div>
+  ${tray()}
+  <div class="photo">
+    <img class="pic" src="assets/img/${d.img}.jpg" alt="${d.alt}" width="1120" height="630" decoding="async">
+    <span class="credit">${d.credit}</span>
+    <div class="place">${flagImg(d.code)}<div><span class="stop">Stop ${j+1} of 7</span><span class="country">${d.country}</span></div></div>
+    ${answered&&right?`<div class="stamp" aria-hidden="true"><div>${flagImg(d.code)}<b>${d.code} · STAMPED</b><small>DEC 2026</small></div></div>`:''}
+  </div>
+  <p class="question" id="q" tabindex="-1">${d.q}</p>
+  <div class="options" role="group" aria-labelledby="q">
+    ${d.options.map((o,k)=>{
+      let cls='option',tag='';
+      if(answered){ if(k===d.answer){cls+=' correct';tag='✓ Correct answer'} else if(k===pick){cls+=' chosen-wrong';tag='Your answer'} }
+      return `<button type="button" class="${cls}" data-k="${k}" ${answered?'disabled':''}><span class="key" aria-hidden="true">${keys[k]}</span><span>${o}</span>${tag?`<span class="tag">${tag}</span>`:''}</button>`}).join('')}
+  </div>
+  ${answered?`<div class="feedback" role="status">
+      <p class="verdict ${right?'':'soft'}">${right?'Passport stamped! Well done!':'Not quite — now you know!'}</p>
+      <p>${d.explain}</p>
+    </div>
+    <button class="btn primary" id="next" type="button">${j===6?'See my passport and certificate ✦':'Next destination ✈'}</button>`:''}
+  `, answered?'#next':'#q', answered?'#next':null);
+  $('#who').textContent=state.name;
+  if(j<6){const pre=new Image(); pre.src='assets/img/'+DEST[j+1].img+'.jpg';}
+  game.querySelectorAll('.option[data-k]').forEach(b=>b.addEventListener('click',()=>answer(+b.dataset.k)));
+  const nx=$('#next'); if(nx) nx.addEventListener('click',()=>{ if(state.i===6) results(); else {state.i++; question();} });
+}
+function answer(k){
+  if(state.answers.length>state.i) return;
+  state.answers.push(k);
+  Sound.play(k===DEST[state.i].answer?'correct':'wrong');
+  question();
+}
+document.addEventListener('keydown',e=>{
+  if(e.altKey||e.ctrlKey||e.metaKey) return;
+  if(e.target&&/^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName)) return;
+  const m={a:0,b:1,c:2,d:3,'1':0,'2':1,'3':2,'4':3}[e.key.toLowerCase()];
+  if(m===undefined) return;
+  const btn=game.querySelector(`.option[data-k="${m}"]:not([disabled])`);
+  if(btn){e.preventDefault(); btn.click();}
+});
+
+function message(s){
+  if(s===7) return ['Outstanding, ','You are a true Christmas Expert.'];
+  if(s>=5) return ['Brilliant work, ','You are a real Christmas Explorer.'];
+  if(s>=3) return ['Well done, ','You have discovered lots of new traditions.'];
+  return ['Thanks for travelling, ','Every journey teaches us something new.'];
+}
+let certURL=null;
+function results(){
+  state.playing=true;
+  const s=score(),[pre,post]=message(s);
+  show(`
+  <h2 id="res-title" tabindex="-1"><span id="r-pre"></span><span id="r-name"></span>!</h2>
+  <p class="res-sub" id="r-post"></p>
+  <p class="score" aria-label="${s} out of 7 stamps">${s} / 7</p>
+  <p class="center">You visited all seven destinations${s?` and collected ${s} passport stamp${s===1?'':'s'}`:''}.</p>
+  <div class="passport" role="list" aria-label="Your passport">
+    ${DEST.map((d,j)=>{const got=state.answers[j]===d.answer;return `<div class="visa ${got?'got':''}" role="listitem"><div class="ring">${flagImg(d.code)}</div>${d.country}<span class="mark">${got?'✓ Stamped':'Visited'}</span></div>`}).join('')}
+  </div>
+  <h3>Your Christmas Explorer certificate</h3>
+  <div class="cert-box" id="cert-box"><div class="loading">Preparing your certificate…</div></div>
+  <div class="actions">
+    <button class="btn" id="dl" type="button" disabled>↓ Download certificate (PNG)</button>
+    <button class="btn" id="pr" type="button" disabled>⎙ Print / Save as PDF</button>
+    <button class="btn" id="again1" type="button">↻ Play again</button>
+  </div>
+  <p class="small center" style="margin-top:8px">On a phone or tablet you can also press and hold the certificate to save it.</p>
+  <h3>Review your answers</h3>
+  <ol class="review">
+    ${DEST.map((d,j)=>{const ok=state.answers[j]===d.answer;return `<li><span class="ic ${ok?'ok':'no'}" aria-label="${ok?'Correct':'Incorrect'}">${ok?'✓':'✗'}</span><div><b>${d.country}</b><div class="q">${d.q}</div>${ok?'':`Your answer: ${d.options[state.answers[j]]}<br>`}Correct answer: <b>${d.options[d.answer]}</b></div></li>`}).join('')}
+  </ol>
+  <button class="btn primary" id="again2" type="button">↻ Play again</button>`,'#res-title');
+  $('#r-pre').textContent=pre; $('#r-name').textContent=state.name; $('#r-post').textContent=post;
+  $('#again1').addEventListener('click',restart); $('#again2').addEventListener('click',restart);
+  Sound.play('finish'); confetti();
+  makeCertificate(state.name).then(({blob,url})=>{
+    if(certURL) URL.revokeObjectURL(certURL); certURL=url;
+    const box=$('#cert-box'); box.innerHTML='';
+    const img=new Image(); img.src=url; img.alt='Christmas Explorer certificate for '+state.name; img.width=1600; img.height=1120; box.appendChild(img);
+    $('#print-img').src=url;
+    const dl=$('#dl'),pr=$('#pr'); dl.disabled=pr.disabled=false;
+    dl.addEventListener('click',()=>{
+      const a=document.createElement('a'); a.href=url; a.download='Christmas_Explorer_Certificate_'+fileSafe(state.name)+'.png';
+      document.body.appendChild(a); a.click(); a.remove();
+    });
+    pr.addEventListener('click',()=>window.print());
+  }).catch(err=>{ $('#cert-box').innerHTML='<div class="loading">Sorry, the certificate could not be drawn in this browser. Please try Chrome, Edge or Safari.</div>'; console.error(err); });
+}
+function fileSafe(n){return (n.replace(/[^\p{L}\p{N}]+/gu,'_').replace(/^_+|_+$/g,'')||'Explorer').slice(0,40)}
+function restart(){ welcome(); const f=$('#player'); if(f) f.focus(); }
+
+/* ------------------------------------------------------------------ certificate */
+const flagBitmaps={};
+function loadFlag(code){
+  if(flagBitmaps[code]) return flagBitmaps[code];
+  return flagBitmaps[code]=new Promise((res,rej)=>{const im=new Image(); im.onload=()=>res(im); im.onerror=rej; im.src=FLAGS[code].src;});
+}
+async function makeCertificate(name){
+  const W=1600,H=1120,S=1.5;
+  const c=document.createElement('canvas'); c.width=W*S; c.height=H*S;
+  const x=c.getContext('2d'); x.scale(S,S);
+  if(document.fonts&&document.fonts.ready) await document.fonts.ready;
+  const flags=await Promise.all(DEST.map(d=>loadFlag(d.code)));
+  const gold='#F4D38E',gold2='#d9b66a',ivory='#F8F5ED';
+  const SERIF='Georgia, "Times New Roman", Times, serif',SANS='"Avenir Next", "Segoe UI", Helvetica, Arial, sans-serif';
+  // background
+  let g=x.createRadialGradient(800,470,60,800,560,980); g.addColorStop(0,'#2a5078'); g.addColorStop(.45,'#1E3B5D'); g.addColorStop(1,'#0b1c33');
+  x.fillStyle=g; x.fillRect(0,0,W,H);
+  // soft light glow behind title
+  g=x.createRadialGradient(800,300,10,800,300,520); g.addColorStop(0,'rgba(244,211,142,.12)'); g.addColorStop(1,'rgba(244,211,142,0)'); x.fillStyle=g; x.fillRect(0,0,W,H);
+  // snowflakes + sparkles (fixed pattern, kept away from the text)
+  function flake(cx,cy,r,a){x.save();x.translate(cx,cy);x.strokeStyle=`rgba(248,245,237,${a})`;x.lineWidth=1.6;x.lineCap='round';
+    for(let k=0;k<6;k++){x.rotate(Math.PI/3);x.beginPath();x.moveTo(0,0);x.lineTo(0,-r);x.moveTo(0,-r*.55);x.lineTo(r*.22,-r*.75);x.moveTo(0,-r*.55);x.lineTo(-r*.22,-r*.75);x.stroke();}x.restore();}
+  function sparkle(cx,cy,r,col=gold){x.beginPath();for(let k=0;k<8;k++){const ang=k*Math.PI/4-Math.PI/2,rr=k%2?r*.22:r;x.lineTo(cx+Math.cos(ang)*rr,cy+Math.sin(ang)*rr);}x.closePath();x.fillStyle=col;x.fill();}
+  for(let k=0;k<70;k++){const px=90+(k*137.5)%1420,py=90+(k*211.3)%940;
+    const inText=px>250&&px<1350&&py>110&&py<1000; if(inText) continue;
+    if(k%3===0) flake(px,py,7+k%9,.22); else sparkle(px,py,3+k%6,'rgba(244,211,142,.55)');}
+  // borders
+  x.strokeStyle=gold; x.lineWidth=4; x.strokeRect(30,30,W-60,H-60);
+  x.lineWidth=1; x.strokeStyle='rgba(244,211,142,.7)'; x.strokeRect(44,44,W-88,H-88);
+  x.lineWidth=2; x.strokeStyle=gold; x.strokeRect(62,62,W-124,H-124);
+  // corner ornaments
+  for(const [cx,cy] of [[62,62],[W-62,62],[62,H-62],[W-62,H-62]]){
+    x.save(); x.translate(cx,cy); x.rotate(Math.PI/4); x.fillStyle='#102A49'; x.fillRect(-16,-16,32,32); x.strokeStyle=gold; x.lineWidth=2; x.strokeRect(-16,-16,32,32); x.restore();
+    sparkle(cx,cy,13);
+  }
+  // baubles hanging from the top border
+  function bauble(bx,len,r,c1,c2){
+    x.strokeStyle='rgba(244,211,142,.8)'; x.lineWidth=1.5; x.beginPath(); x.moveTo(bx,62); x.lineTo(bx,62+len); x.stroke();
+    const by=62+len+8+r;
+    x.fillStyle=gold2; x.fillRect(bx-7,62+len,14,10);
+    const gr=x.createRadialGradient(bx-r*.35,by-r*.4,r*.1,bx,by,r); gr.addColorStop(0,c1); gr.addColorStop(1,c2);
+    x.beginPath(); x.arc(bx,by,r,0,Math.PI*2); x.fillStyle=gr; x.fill();
+    x.strokeStyle='rgba(244,211,142,.75)'; x.lineWidth=1.5; x.beginPath(); x.ellipse(bx,by,r,r*.28,0,0,Math.PI*2); x.stroke();
+    x.beginPath(); x.arc(bx-r*.35,by-r*.4,r*.18,0,Math.PI*2); x.fillStyle='rgba(255,255,255,.45)'; x.fill();
+  }
+  bauble(170,70,30,'#fbe7b5','#b98c35'); bauble(240,28,21,'#d46a78','#6e1f2c'); bauble(305,92,17,'#9fc7e8','#2a4f7a');
+  bauble(1430,70,30,'#fbe7b5','#b98c35'); bauble(1360,28,21,'#d46a78','#6e1f2c'); bauble(1295,92,17,'#9fc7e8','#2a4f7a');
+  // text helpers
+  function spaced(t,y,size,weight,family,col,sp){x.font=weight+' '+size+'px '+family;x.fillStyle=col;x.textAlign='left';x.textBaseline='alphabetic';
+    const chars=Array.from(t),ws=chars.map(ch=>x.measureText(ch).width),tot=ws.reduce((a,b)=>a+b,0)+sp*(chars.length-1);
+    let px=800-tot/2; chars.forEach((ch,k)=>{x.fillText(ch,px,y);px+=ws[k]+sp;});}
+  function text(t,y,font,col){x.font=font;x.fillStyle=col;x.textAlign='center';x.textBaseline='alphabetic';x.fillText(t,800,y);}
+  spaced('SPEAKING CLUB 03',150,22,'600',SANS,gold,7);
+  spaced('CERTIFICATE OF COMPLETION',212,32,'600',SANS,gold,6);
+  const tg=x.createLinearGradient(0,250,0,340); tg.addColorStop(0,'#fff1c9'); tg.addColorStop(1,'#e2bb6a');
+  x.save(); x.shadowColor='rgba(0,0,0,.35)'; x.shadowBlur=12; x.shadowOffsetY=3; text('Christmas Explorer',322,'italic 700 96px '+SERIF,tg); x.restore();
+  text('This certificate is proudly presented to',405,'italic 34px '+SERIF,ivory);
+  // name: shrink to fit, then ellipsis if still too long
+  let size=84,nm=name; x.font='700 '+size+'px '+SERIF;
+  while(x.measureText(nm).width>1100&&size>44){size-=2;x.font='700 '+size+'px '+SERIF;}
+  if(x.measureText(nm).width>1100){const ch=Array.from(nm);while(ch.length>1&&x.measureText(ch.join('')+'…').width>1100) ch.pop();nm=ch.join('')+'…';}
+  x.save(); x.shadowColor='rgba(244,211,142,.35)'; x.shadowBlur=18; text(nm,520,'700 '+size+'px '+SERIF,ivory); x.restore();
+  // rule with diamond
+  x.strokeStyle=gold; x.lineWidth=2; x.beginPath(); x.moveTo(330,556); x.lineTo(780,556); x.moveTo(820,556); x.lineTo(1270,556); x.stroke();
+  x.save(); x.translate(800,556); x.rotate(Math.PI/4); x.fillStyle=gold; x.fillRect(-7,-7,14,14); x.restore();
+  text('for completing a festive journey around the world',618,'34px '+SERIF,ivory);
+  text('and discovering seven wonderful Christmas traditions.',664,'34px '+SERIF,ivory);
+  // seven passport stamps with full-colour flags and country codes
+  DEST.forEach((d,j)=>{
+    const cx=800+(j-3)*164,cy=790,R=62,rot=[-.10,.06,-.04,.09,-.08,.05,-.06][j];
+    x.save(); x.translate(cx,cy); x.rotate(rot);
+    x.beginPath(); x.arc(0,0,R,0,Math.PI*2); x.fillStyle='rgba(16,42,73,.85)'; x.fill();
+    x.strokeStyle=gold; x.lineWidth=3.5; x.stroke();
+    x.setLineDash([4,5]); x.lineWidth=1.5; x.beginPath(); x.arc(0,0,R-9,0,Math.PI*2); x.stroke(); x.setLineDash([]);
+    sparkle(0,-R+20,6);
+    const fh=36,fw=Math.min(66,fh*FLAGS[d.code].ratio),fx=-fw/2,fy=-fh/2-4;
+    x.save(); x.beginPath(); if(x.roundRect) x.roundRect(fx,fy,fw,fh,3); else x.rect(fx,fy,fw,fh); x.clip();
+    x.drawImage(flags[j],fx,fy,fw,fh); x.restore();
+    x.strokeStyle='rgba(244,211,142,.9)'; x.lineWidth=1.2; x.strokeRect(fx,fy,fw,fh);
+    x.font='700 17px '+SANS; x.fillStyle=ivory; x.textAlign='center'; x.fillText(d.code,0,fy+fh+24);
+    x.restore();
+  });
+  spaced('Seven countries explored  •  Christmas 2026',915,26,'600',SANS,gold,2);
+  text('Stay curious. Keep exploring!',985,'italic 40px '+SERIF,ivory);
+  const blob=await new Promise((res,rej)=>c.toBlob(b=>b?res(b):rej(new Error('toBlob failed')),'image/png'));
+  return {blob,url:URL.createObjectURL(blob),width:c.width,height:c.height};
+}
+
+/* ------------------------------------------------------------------ decoration */
+function confetti(){
+  if(reduceMotion.matches) return;
+  const cv=document.createElement('canvas'); cv.id='confetti'; cv.setAttribute('aria-hidden','true'); document.body.appendChild(cv);
+  const ctx=cv.getContext('2d'),dpr=Math.min(2,window.devicePixelRatio||1);
+  const resize=()=>{cv.width=innerWidth*dpr;cv.height=innerHeight*dpr;ctx.setTransform(dpr,0,0,dpr,0,0)}; resize();
+  const cols=['#F4D38E','#F8F5ED','#d9b66a','#c45a68','#3f8f6b','#8fb8de'];
+  const P=Array.from({length:140},()=>({x:innerWidth*(.2+Math.random()*.6),y:-20-Math.random()*innerHeight*.3,vx:(Math.random()-.5)*5,vy:2+Math.random()*3,
+    w:5+Math.random()*6,h:8+Math.random()*8,r:Math.random()*6,vr:(Math.random()-.5)*.25,c:cols[Math.floor(Math.random()*cols.length)]}));
+  const t0=performance.now();
+  (function frame(t){
+    const el=t-t0; ctx.clearRect(0,0,innerWidth,innerHeight);
+    ctx.globalAlpha=el>3200?Math.max(0,1-(el-3200)/900):1;
+    P.forEach(p=>{p.x+=p.vx;p.y+=p.vy;p.vy+=.04;p.vx*=.99;p.r+=p.vr;
+      ctx.save();ctx.translate(p.x,p.y);ctx.rotate(p.r);ctx.fillStyle=p.c;ctx.fillRect(-p.w/2,-p.h/2,p.w,p.h*Math.abs(Math.cos(p.r*1.7)));ctx.restore();});
+    if(el<4100) requestAnimationFrame(frame); else cv.remove();
+  })(t0);
+}
+function decorate(){
+  const L=$('#lights'); const n=Math.max(8,Math.min(18,Math.floor(innerWidth/48)));
+  for(let k=0;k<n;k++){const s=document.createElement('span');const p=(k+.5)/n;s.style.left=(p*100)+'%';s.style.top=(10+Math.sin(p*Math.PI)*6)+'px';s.style.animationDelay=(-(k*0.43)%3.2)+'s';L.appendChild(s);}
+  for(let k=0;k<20;k++){const s=document.createElement('span');s.className='snow';s.setAttribute('aria-hidden','true');s.textContent='❄';
+    s.style.left=(k*53%100)+'%';s.style.fontSize=(9+k%11)+'px';s.style.opacity=(.25+(k%5)*.08).toFixed(2);
+    s.style.animationDuration=(11+k%9)+'s';s.style.animationDelay=(-(k*1.7)%14)+'s';s.style.setProperty('--drift',((k%2?1:-1)*(10+k%30))+'px');document.body.appendChild(s);}
+  const ul=$('#credits');
+  CREDITS.forEach(([where,what,url,lic,licUrl])=>{const li=document.createElement('li');
+    const b=document.createElement('b');b.textContent=where+': ';li.appendChild(b);
+    if(url){const a=document.createElement('a');a.href=url;a.target='_blank';a.rel='noopener noreferrer';a.textContent=what;li.appendChild(a);} else li.appendChild(document.createTextNode(what));
+    li.appendChild(document.createTextNode(' — '));
+    if(licUrl){const a=document.createElement('a');a.href=licUrl;a.target='_blank';a.rel='noopener noreferrer';a.textContent=lic;li.appendChild(a);} else li.appendChild(document.createTextNode(lic));
+    ul.appendChild(li);});
+}
+decorate();
+welcome();
+</script>
+</body>
+</html>
